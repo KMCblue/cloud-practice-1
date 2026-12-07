@@ -9,20 +9,8 @@ button:hover { background: #0550ae; }
 #message, #cloudInfo { margin-top: 15px; font-weight: bold; color: #24292f; }
 footer { text-align: center; padding: 20px; background: #24292f; color: white; }
 
-.cloud-services {
-    background: #eaf2ff;
-    border: 2px solid #0969da;
-    border-radius: 12px;
-    padding: 20px;
-    margin-bottom: 20px;
-}
+.cloud-services {background: #eaf2ff; border: 2px solid #0969da; border-radius: 12px; padding: 20px; margin-bottom: 20px;}
 
-.cloud-services h2 {
-    color: #24292f;
-    margin-top: 0;
-}
+.cloud-services h2 { color: #24292f; margin-top: 0;}
 
-.cloud-services p {
-    line-height: 1.6;
-    margin-bottom: 10px;
-}
+.cloud-services p { line-height: 1.6; margin-bottom: 10px;}
