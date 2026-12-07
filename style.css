@@ -14,3 +14,4 @@ footer { text-align: center; padding: 20px; background: #24292f; color: white; }
 .cloud-services h2 { color: #24292f; margin-top: 0;}
 
 .cloud-services p { line-height: 1.6; margin-bottom: 10px;}
+.cloud-services p:last-child { margin-bottom: 0;}
